@@ -103,9 +103,8 @@ Example configuration using `db.properties`:
 
 ```properties
 user=root
-password=your_password
-dburl=jdbc:mysql://localhost:3306/salesdb
-useSSL=false
+password=123456
+dburl=jdbc:mysql://localhost:3306/salesdb?allowPublicKeyRetrieval=true&useSSL=false
 ```
 
 Example database creation:
